@@ -1907,7 +1907,7 @@
 - [nab138/iloader](https://github.com/nab138/iloader) - User friendly sideloader
 - [SpotCompiled/SpotC-Plus-Plus](https://github.com/SpotCompiled/SpotC-Plus-Plus) - Compiled EeveeSpotify + QOL Enhancements IPA's, the ultimate compilement.
 - [SideStore/SideStore](https://github.com/SideStore/SideStore) - SideStore is a fork of AltStore that doesn't require an AltServer.
-- [GeoPortApp/geoport-desktop](https://github.com/GeoPortApp/geoport-desktop) - GeoPort Desktop — Free Open-Source iOS & iPhone GPS Location Simulator, Spoofer & GPX Route Studio for macOS, Windows & Linux (iOS 17 – iOS 26+, No Jailbreak)
+- [GeoPortApp/geoport-desktop](https://github.com/GeoPortApp/geoport-desktop) - GeoPort Desktop: iOS & iPhone GPS Location Simulator, Spoofer & GPX Route Studio for macOS, Windows & Linux (iOS 17 to 27+, No Jailbreak)
 - [ente/ente](https://github.com/ente/ente) - 💚 End-to-end encrypted cloud for everything.
 - [argmaxinc/argmax-oss-swift](https://github.com/argmaxinc/argmax-oss-swift) - On-device Speech AI for Apple Silicon
 - [majd/ipatool](https://github.com/majd/ipatool) - Command-line tool that allows you to search for iOS, iPadOS, tvOS, watchOS, visionOS, and macOS apps on the App Store, and download .ipa or macOS .pkg app packages.
@@ -2122,7 +2122,7 @@
 - [tonyantony300/dashbeam](https://github.com/tonyantony300/dashbeam) - Share files nearby and beyond.
 - [mmulet/term.everything](https://github.com/mmulet/term.everything) - Run any GUI app in the terminal❗
 - [siderolabs/talos](https://github.com/siderolabs/talos) - Talos Linux is a modern Linux distribution built for Kubernetes.
-- [GeoPortApp/geoport-desktop](https://github.com/GeoPortApp/geoport-desktop) - GeoPort Desktop — Free Open-Source iOS & iPhone GPS Location Simulator, Spoofer & GPX Route Studio for macOS, Windows & Linux (iOS 17 – iOS 26+, No Jailbreak)
+- [GeoPortApp/geoport-desktop](https://github.com/GeoPortApp/geoport-desktop) - GeoPort Desktop: iOS & iPhone GPS Location Simulator, Spoofer & GPX Route Studio for macOS, Windows & Linux (iOS 17 to 27+, No Jailbreak)
 - [clash-verge-rev/clash-verge-rev](https://github.com/clash-verge-rev/clash-verge-rev) - A modern GUI client based on Tauri, designed to run in Windows, macOS and Linux for tailored proxy experience
 - [team-spotube/spotube](https://github.com/team-spotube/spotube) - 🎧 Open source music streaming app! Available for both desktop & mobile!
 - [daipeihust/im-select](https://github.com/daipeihust/im-select) - 📟 Switch your input method through terminal
@@ -2308,7 +2308,7 @@
 - [JerryZLiu/Dayflow](https://github.com/JerryZLiu/Dayflow) - The automatic work journal/time tracker. Privately turns your screen into a timeline of what you actually accomplished. Open-source and local-first.
 - [mogenson/PaperWM.spoon](https://github.com/mogenson/PaperWM.spoon) - Tiled scrollable window manager for MacOS
 - [wojciech-kulik/FlashSpace](https://github.com/wojciech-kulik/FlashSpace) - FlashSpace is a blazingly fast virtual workspace manager for macOS ⚡
-- [GeoPortApp/geoport-desktop](https://github.com/GeoPortApp/geoport-desktop) - GeoPort Desktop — Free Open-Source iOS & iPhone GPS Location Simulator, Spoofer & GPX Route Studio for macOS, Windows & Linux (iOS 17 – iOS 26+, No Jailbreak)
+- [GeoPortApp/geoport-desktop](https://github.com/GeoPortApp/geoport-desktop) - GeoPort Desktop: iOS & iPhone GPS Location Simulator, Spoofer & GPX Route Studio for macOS, Windows & Linux (iOS 17 to 27+, No Jailbreak)
 - [team-spotube/spotube](https://github.com/team-spotube/spotube) - 🎧 Open source music streaming app! Available for both desktop & mobile!
 - [trycua/cua](https://github.com/trycua/cua) - Scale computer-use 2.0 with open-source drivers, cross-OS sandboxes, and benchmarks for training, evaluation, and data generation.
 - [argmaxinc/argmax-oss-swift](https://github.com/argmaxinc/argmax-oss-swift) - On-device Speech AI for Apple Silicon
@@ -2763,6 +2763,7 @@
 
 ## others 
 
+- [Ikaleio/dubias](https://github.com/Ikaleio/dubias) - Model fingerprint detection with a shared Web and Bun CLI reference bank
 - [WhiteBr1ck/agy-powertools](https://github.com/WhiteBr1ck/agy-powertools) - Antigravity 2.0 原生界面增强插件：界面汉化、类 Codex 紧凑排版与阶段汇报、上下文与缓存监控、会话分支及本地用量面板
 - [swipt-automation/Swipterm](https://github.com/swipt-automation/Swipterm) - A Linux environment and Ghostty-based terminal for iOS.
 - [johnlindquist/pi-emphasis](https://github.com/johnlindquist/pi-emphasis) - Pi extension: colored status pills with icons, labeled headings and colored bold, so assistant replies are easy to scan
@@ -4279,7 +4280,7 @@
 - [getpaseo/paseo](https://github.com/getpaseo/paseo) - Orchestrate multiple coding agents from desktop and mobile
 - [webadderallorg/Recordly](https://github.com/webadderallorg/Recordly) - Create polished demo videos without editing skills. Mac/Windows/Linux
 - [tonyantony300/dashbeam](https://github.com/tonyantony300/dashbeam) - Share files nearby and beyond.
-- [GeoPortApp/geoport-desktop](https://github.com/GeoPortApp/geoport-desktop) - GeoPort Desktop — Free Open-Source iOS & iPhone GPS Location Simulator, Spoofer & GPX Route Studio for macOS, Windows & Linux (iOS 17 – iOS 26+, No Jailbreak)
+- [GeoPortApp/geoport-desktop](https://github.com/GeoPortApp/geoport-desktop) - GeoPort Desktop: iOS & iPhone GPS Location Simulator, Spoofer & GPX Route Studio for macOS, Windows & Linux (iOS 17 to 27+, No Jailbreak)
 - [clash-verge-rev/clash-verge-rev](https://github.com/clash-verge-rev/clash-verge-rev) - A modern GUI client based on Tauri, designed to run in Windows, macOS and Linux for tailored proxy experience
 - [team-spotube/spotube](https://github.com/team-spotube/spotube) - 🎧 Open source music streaming app! Available for both desktop & mobile!
 - [trycua/cua](https://github.com/trycua/cua) - Scale computer-use 2.0 with open-source drivers, cross-OS sandboxes, and benchmarks for training, evaluation, and data generation.
